@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sell Your Grain | Kisan Vyapar</title>
+
+  <link href="css/bootstrap.min.css" rel="stylesheet">
+  <link href="icofont/icofont.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+  <link href="styles.css" rel="stylesheet">
+  <link href="sell.css" rel="stylesheet">
+</head>
+
+<body class="sell-page">
+  <nav class="navbar navbar-default navbar-fixed-top site-nav">
+    <div class="container nav-wrap">
+      <div class="navbar-header">
+        <a class="navbar-brand brand" href="index.html#home">
+          <span class="brand-mark"><i class="fa fa-leaf"></i></span>
+          <span class="brand-name">
+            Kisan<span> Vyapar</span>
+            <small>GRAIN MARKETPLACE</small>
+          </span>
+        </a>
+      </div>
+
+      <div class="navbar-nav navbar-right nav-links">
+        <a href="products.html">Marketplace</a>
+        <a href="kishan.html">Our story</a>
+        <a href="kishan.html#contact">Contact</a>
+        <a class="nav-cta active" href="sell.html">Sell your grain</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="sell-hero">
+      <div class="container sell-hero-inner">
+        <div>
+          <div class="eyebrow"><span></span> FOR FARMERS</div>
+          <h1>Your harvest<br><em>deserves a fair market.</em></h1>
+          <p>
+            Share a few details about your grain and help buyers find the
+            harvest that’s right for them.
+          </p>
+          <div class="sell-steps">
+            <span><b>01</b> Add harvest details</span>
+            <span><b>02</b> Set your asking price</span>
+            <span><b>03</b> Connect with buyers</span>
+          </div>
+        </div>
+
+        <div class="sell-art">
+          <i class="fa fa-leaf"></i>
+          <span>GROWN WITH CARE<br><b>READY TO FIND ITS MARKET</b></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="sell-section section-pad">
+      <div class="container sell-layout">
+        <div>
+          <div class="eyebrow"><span></span> CREATE A LISTING</div>
+          <h2>Tell buyers about<br><em>your harvest.</em></h2>
+          <p class="intro">
+            Add clear, accurate details so buyers can compare your grain and contact you.
+          </p>
+
+          <form id="listingForm" class="listing-form">
+            <h3><span>01</span> Grain details</h3>
+            <div class="fields">
+              <label>Grain type
+                <select name="grain" required>
+                  <option value="">Select grain</option>
+                  <option>Wheat</option>
+                  <option>Rice</option>
+                  <option>Maize</option>
+                  <option>Millet</option>
+                  <option>Barley</option>
+                  <option>Other</option>
+                </select>
+              </label>
+
+              <label>Variety
+                <input name="variety" required placeholder="e.g. Sharbati">
+              </label>
+
+              <label>Available quantity (kg)
+                <input name="quantity" type="number" min="1" required placeholder="e.g. 2500">
+              </label>
+
+              <label>Expected price per quintal (Rs)
+                <input name="price" type="number" min="1" required placeholder="e.g. 2600">
+              </label>
+
+              <label>Harvest season
+                <select name="season" required>
+                  <option value="">Select season</option>
+                  <option>Kharif</option>
+                  <option>Rabi</option>
+                  <option>Zaid</option>
+                  <option>Other</option>
+                </select>
+              </label>
+
+              <label>Harvest year
+                <input name="year" type="number" min="2020" max="2035" value="2026" required>
+              </label>
+            </div>
+
+            <h3><span>02</span> Farm location</h3>
+            <div class="fields">
+              <label>Village / town
+                <input name="town" required placeholder="Village or town">
+              </label>
+
+              <label>District
+                <input name="district" required placeholder="District">
+              </label>
+
+              <label class="wide">State
+                <select name="state" required>
+                  <option value="">Select state</option>
+                  <option>Madhya Pradesh</option>
+                  <option>Uttar Pradesh</option>
+                  <option>Rajasthan</option>
+                  <option>Haryana</option>
+                  <option>Punjab</option>
+                  <option>Maharashtra</option>
+                  <option>Gujarat</option>
+                  <option>Telangana</option>
+                  <option>Karnataka</option>
+                  <option>Other</option>
+                </select>
+              </label>
+            </div>
+
+            <h3><span>03</span> Your contact details</h3>
+            <div class="fields">
+              <label>Farmer / seller name
+                <input name="seller" required placeholder="Your name">
+              </label>
+
+              <label>Mobile number
+                <input
+                  name="phone"
+                  type="tel"
+                  pattern="[0-9+() -]{8,16}"
+                  required
+                  placeholder="Your mobile number"
+                >
+              </label>
+
+              <label class="wide">Short description
+                <textarea
+                  name="description"
+                  rows="3"
+                  maxlength="220"
+                  placeholder="Quality, packaging, pickup or delivery details (optional)"
+                ></textarea>
+              </label>
+            </div>
+
+            <label class="consent">
+              <input type="checkbox" required>
+              I confirm these details are accurate and agree to be contacted by interested buyers.
+            </label>
+
+            <button class="button button-green" type="submit">
+              Preview my listing <i class="fa fa-arrow-right"></i>
+            </button>
+
+            <p class="demo-note">
+              <i class="fa fa-info-circle"></i>
+              Frontend demo: the preview is not published or saved. A backend is needed
+              to store listings and share them with buyers.
+            </p>
+
+            <div id="feedback" role="status" hidden></div>
+          </form>
+        </div>
+
+        <aside>
+          <article class="preview">
+            <div class="tag">LISTING PREVIEW</div>
+            <div class="preview-img">
+              <i class="fa fa-picture-o"></i>
+              <span>YOUR HARVEST</span>
+            </div>
+
+            <div class="preview-body">
+              <div class="preview-head">
+                <div>
+                  <h4 id="pGrain">Your grain</h4>
+                  <span id="pVariety">Variety appears here</span>
+                </div>
+                <b id="pPrice">Rs —<small>per quintal</small></b>
+              </div>
+
+              <p><i class="fa fa-balance-scale"></i> Quantity <strong id="pQuantity">— kg</strong></p>
+              <p><i class="fa fa-map-marker"></i> Location <strong id="pLocation">Your district, state</strong></p>
+              <p><i class="fa fa-user-o"></i> Seller <strong id="pSeller">Your name</strong></p>
+
+              <hr>
+              <small>Interested buyers can contact you about this harvest.</small>
+            </div>
+          </article>
+
+          <div class="tip">
+            <b>A clear listing builds trust</b>
+            <p>Name the grain variety, give the exact quantity and set a price per quintal.</p>
+          </div>
+
+          <a class="market-link" href="products.html">
+            See the grain marketplace <i class="fa fa-arrow-right"></i>
+          </a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-main">
+      <a class="brand footer-brand" href="kishan.html">
+        <span class="brand-mark"><i class="fa fa-leaf"></i></span>
+        <span class="brand-name">Kisan<span> Vyapar</span><small>GRAIN MARKETPLACE</small></span>
+      </a>
+      <p>Growing a better way to trade.</p>
+      <a href="#" class="back-top">BACK TO TOP <i class="fa fa-arrow-up"></i></a>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year"></span> Kisan Vyapar</span>
+      <span>Rooted in trust. Ready for growth.</span>
+    </div>
+  </footer>
+
+  <script src="Boot3Lib/js/jquery.js"></script>
+  <script src="Boot3Lib/js/bootstrap.min.js"></script>
+  <script src="sell.js"></script>
+</body>
+</html>
